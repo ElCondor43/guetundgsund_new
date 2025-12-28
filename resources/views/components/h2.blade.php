@@ -1,0 +1,1 @@
+<h2 {{ $attributes->merge(['class' => 'text-3xl text-green-700 font-roboto']) }}>{{ $slot }}</h2>

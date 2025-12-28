@@ -1,0 +1,1 @@
+<div class="border rounded-lg px-4 py-2 text-md bg-green-50">{{ $slot }}</div>

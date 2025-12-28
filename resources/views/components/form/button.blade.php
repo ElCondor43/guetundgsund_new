@@ -1,0 +1,1 @@
+<button {{ $attributes->merge(['class' => 'bg-blue-800 px-2 py-1 rounded-md text-blue-50 hover:shadow-lg hover:text-blue-200 duration-300']) }}>{{ $slot }}</button>
